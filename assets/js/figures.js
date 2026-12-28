@@ -58,17 +58,35 @@
       for (let i=0; i<raw.length; i++) view.setUint8(i,raw.charCodeAt(i));
       field.points = new Float32Array(raw.length/4);
       for (let i=0; i<field.points.length; i++) field.points[i]=view.getFloat32(4*i,true);
-      let total = 0;
-      for (const level of field.levels) {
-        if (!tiles.has(level)) tiles.set(level,decode(meshes[level].faces,false));
-        total += tiles.get(level).length;
-      }
-      field.faces = new Uint32Array(total);
-      let k=0, shift=0;
-      for (const level of field.levels) {
-        const data = tiles.get(level);
-        for (let j=0; j<data.length; j++) field.faces[k++] = shift + data[j];
-        shift += meshes[level].count;
+      if (field.deltaFaces) {
+        // The genus-65 Dirichlet cut crosses octagons. Its mesh uses explicit
+        // vertex indices, stored as signed varint deltas between triangles.
+        const bytes = atob(field.deltaFaces);
+        const faces = new Uint32Array(3 * field.faceCount);
+        for (let i=0, k=0; i<faces.length; i++) {
+          let value=0, shift=0, byte;
+          do {
+            byte=bytes.charCodeAt(k++);
+            value|=(byte & 127) << shift;
+            shift+=7;
+          } while (byte & 128);
+          const delta=(value >>> 1) ^ -(value & 1);
+          faces[i]=(i<3 ? 0 : faces[i-3]) + delta;
+        }
+        field.faces=faces;
+      } else {
+        let total = 0;
+        for (const level of field.levels) {
+          if (!tiles.has(level)) tiles.set(level,decode(meshes[level].faces,false));
+          total += tiles.get(level).length;
+        }
+        field.faces = new Uint32Array(total);
+        let k=0, shift=0;
+        for (const level of field.levels) {
+          const data = tiles.get(level);
+          for (let j=0; j<data.length; j++) field.faces[k++] = shift + data[j];
+          shift += meshes[level].count;
+        }
       }
     }
     const H=decode(field.heights[index]), xy=field.points, faces=field.faces;
@@ -309,13 +327,13 @@
   function syncCaption() {
     const value=eigenvalues[genus][index].toFixed(2);
     const prefix=genus===65?'eigenfunction-':'eigenfunction-g'+genus+'-';
-    const url=new URL(prefix+(index+1)+'.webp',images).href;
+    const url=new URL(prefix+(index+1)+(genus===65?'.webp?d65':'.webp'),images).href;
     if(still.src!==url)still.src=url;
     still.alt='Eigenfunction on a hyperbolic surface of genus '+genus+'. Eigenvalue about '+value+'.';
     canvas.setAttribute('aria-label',still.alt);
     wrap.setAttribute('aria-label','Eigenfunctions on a hyperbolic surface of genus '+genus);
     const tiles=genus-1;
-    const label=tiles===1?'One irregular octagon':tiles+' octagons';
+    const label=genus===65?'Dirichlet domain':tiles===1?'One irregular octagon':tiles+' octagons';
     surfaceDetail.textContent=genus===2 ? 'The base surface has two handles. It comes from gluing opposite sides of the irregular octagon studied by Aurich and Steiner.' :
       'This surface has '+genus+' handles. We join '+tiles+' copies of the Aurich–Steiner octagon using a fixed random gluing. Each copy is one sheet of the cover.';
     viewing.textContent=(topView && interactive()?'The outline shows a fundamental domain in the Poincaré disk. Colour shows signed amplitude.':'Height and colour show signed amplitude. The wave stays fixed as the view rotates.')+' Changing genus keeps the same spectral window.';

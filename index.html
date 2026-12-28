@@ -11,8 +11,8 @@
     <link rel="stylesheet" href="assets/css/main.css">
     <noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
     <script defer src="assets/js/main.js"></script>
-    <script defer src="assets/js/modes.js"></script>
-    <script defer src="assets/js/figures.js"></script>
+    <script defer src="assets/js/modes.js?d65"></script>
+    <script defer src="assets/js/figures.js?d65"></script>
     <script defer src="assets/js/crystal-data.js"></script>
     <script defer src="assets/js/crystal.js"></script>
   </head>
@@ -75,7 +75,7 @@
             <canvas tabindex="0" role="img" width="1280" height="1075"
                     aria-label="A free quantum particle on a hyperbolic surface of genus 65. Height and shades of blue show the signed amplitude of a standing wave."
                     aria-describedby="wave-description figure-help" title="Drag or use arrow keys to rotate. Home resets the view."></canvas>
-            <img class="still" src="images/eigenfunction-3.webp" alt="A free quantum particle on a hyperbolic surface of genus 65. Height and shades of blue show the signed amplitude of a standing wave." width="1280" height="1075">
+            <img class="still" src="images/eigenfunction-3.webp?d65" alt="A free quantum particle on a hyperbolic surface of genus 65. Height and shades of blue show the signed amplitude of a standing wave." width="1280" height="1075">
             <svg class="tile-lines" viewBox="-1 -1 2 2" aria-hidden="true" hidden><path class="tile-underlay"/><path class="tile-seams"/><path class="tile-boundary"/></svg>
             <span class="sr-only" id="figure-help">Drag or use the arrow keys to rotate. Press Home to reset the view.</span>
           </div>
@@ -86,7 +86,7 @@
                 <button type="button" data-genus="2" aria-pressed="false" title="Genus 2 · one octagon">2</button>
                 <button type="button" data-genus="5" aria-pressed="false" title="Genus 5 · 4 octagons">5</button>
                 <button type="button" data-genus="17" aria-pressed="false" title="Genus 17 · 16 octagons">17</button>
-                <button type="button" data-genus="65" aria-pressed="true" title="Genus 65 · 64 octagons">65</button>
+                <button type="button" data-genus="65" aria-pressed="true" title="Genus 65 · 64 sheets">65</button>
               </div>
               <div class="eigen-picker" role="group" aria-label="Approximate Laplace eigenvalue">
                 <span>Eigenvalue <i>λ</i></span>
@@ -494,7 +494,7 @@
       </div>
       <div class="note-content" role="region" aria-labelledby="eigenfunctions-title" tabindex="0">
           <p class="mode-detail">Numerical eigenvalue λ ≈ 36.46</p>
-          <p class="surface-detail">This surface has 65 handles. Its fundamental domain consists of 64 copies of an irregular octagon.</p>
+          <p class="surface-detail">This surface has 65 handles. The plot shows the Dirichlet domain of the 64-sheeted cover.</p>
           <p class="viewing">Height and colour show signed amplitude. Changing genus keeps the same spectral window.</p>
           <p>A classical particle follows a geodesic on this surface. Two trajectories starting almost side by side can separate exponentially fast. This is a feature of <a href="https://numdam.org/articles/10.5802/aif.2340/" target="_blank" rel="noopener noreferrer">Anosov dynamics<span class="sr-only"> (opens in a new tab)</span></a>.</p>
           <p>A free quantum particle has standing waves satisfying −Δ<i>u</i> = λ<i>u</i>. The probability of finding the particle in a region is the integral of |<i>u</i>|² over it, for a normalised wave. A deep trough counts just as much as a peak of the same height.</p>
