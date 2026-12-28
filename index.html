@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fafaf8">
+    <meta name="author" content="Tuomas Sahlsten">
+    <meta name="description" content="Tuomas Sahlsten, mathematician and Associate Professor at the University of Helsinki. Fractal geometry, probability, harmonic analysis and dynamical systems, with applications to quantum dynamics in crystals and chaotic systems.">
+    <title>Tuomas Sahlsten — Mathematician</title>
+    <link rel="icon" type="image/svg+xml" href="images/mark.svg">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/modes.js"></script>
+    <script defer src="assets/js/figures.js"></script>
+    <script defer src="assets/js/crystal-data.js"></script>
+    <script defer src="assets/js/crystal.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="more-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.2m0-9v.45"/></symbol>
+      <symbol id="dismiss" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7.5-7.5L20 12l-7.5 7.5"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.5 20 12 6 20.5Z" stroke="none" fill="currentColor"/></symbol>
+      <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5v14m7-14v14" stroke-width="3" stroke-linecap="butt"/></symbol>
+    </svg>
+
+    <header class="masthead">
+      <div class="container bar">
+        <a class="brand" href="#top" aria-label="Tuomas Sahlsten, back to top">
+          <svg class="brand-mark" width="39" height="39" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <desc>A classical billiard orbit in the Aurich–Steiner octagon</desc>
+            <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M92.772 78.850A24.1441 24.1441 0 0 0 58.312 97.004A45.0063 45.0063 0 0 0 12.071 67.426A18.4000 18.4000 0 0 0 2.990 48.287A17.0814 17.0814 0 0 0 7.228 21.150A24.1441 24.1441 0 0 0 41.688 2.996A45.0063 45.0063 0 0 0 87.929 32.574A18.4000 18.4000 0 0 0 97.010 51.713A17.0814 17.0814 0 0 0 92.772 78.850Z" stroke="#2145e8" stroke-width="3.18"/>
+              <path d="M43.938 77.001A76.5590 76.5590 0 0 1 93.237 54.394A12.8953 12.8953 0 0 1 94.603 50.090A17.5094 17.5094 0 0 0 88.553 61.986A17.4152 17.4152 0 0 0 87.807 77.071A9.3919 9.3919 0 0 1 90.244 75.578A8.1462 8.1462 0 0 0 88.648 77.288A10.4782 10.4782 0 0 1 89.138 73.367A158.8090 158.8090 0 0 0 10.353 55.994A25.7013 25.7013 0 0 0 8.255 21.621A8.6081 8.6081 0 0 1 7.633 21.575A4.8898 4.8898 0 0 0 7.621 21.337A4.0791 4.0791 0 0 1 7.493 21.425A3.7705 3.7705 0 0 0 7.573 21.314A3.9785 3.9785 0 0 1 7.529 21.462A5.1465 5.1465 0 0 0 7.757 21.400A7.5738 7.5738 0 0 1 7.984 21.968A43.4699 43.4699 0 0 0 52.309 19.665A70.7516 70.7516 0 0 1 5.990 50.403A12.1942 12.1942 0 0 0 5.551 46.641A26.5508 26.5508 0 0 1 18.764 67.344A32.2019 32.2019 0 0 0 11.136 38.959A42.0490 42.0490 0 0 0 45.190 10.476A18.8026 18.8026 0 0 1 40.109 8.696A16.5495 16.5495 0 0 0 44.610 9.456A26.4099 26.4099 0 0 1 26.354 22.027A23.0144 23.0144 0 0 1 10.135 25.095A8.6026 8.6026 0 0 0 10.799 22.552A7.5706 7.5706 0 0 1 9.620 24.199A9.8467 9.8467 0 0 0 12.286 22.951A22.2445 22.2445 0 0 1 6.985 51.332A17.8295 17.8295 0 0 0 11.001 39.322A19.4959 19.4959 0 0 0 16.523 23.557A15.5267 15.5267 0 0 1 12.075 31.509A124.9140 124.9140 0 0 1 60.487 89.981A15.7387 15.7387 0 0 0 56.152 91.989A14.5329 14.5329 0 0 1 59.950 91.163A32.6935 32.6935 0 0 0 50.437 83.321A92.5744 92.5744 0 0 0 12.089 34.640A23.3933 23.3933 0 0 0 24.557 22.628A89.7477 89.7477 0 0 0 87.669 36.165A39.4612 39.4612 0 0 1 72.205 31.162A56.6058 56.6058 0 0 1 34.867 16.531A74.1698 74.1698 0 0 0 88.442 40.993A50.2601 50.2601 0 0 0 66.737 82.005A29.7846 29.7846 0 0 0 50.682 83.615A50.5732 50.5732 0 0 1 89.152 60.298A29.3712 29.3712 0 0 1 83.555 32.740A21.4227 21.4227 0 0 0 88.654 41.653A19.2186 19.2186 0 0 0 92.437 55.197A31.3886 31.3886 0 0 1 78.380 32.387A46.6916 46.6916 0 0 0 84.321 76.503A13.1625 13.1625 0 0 1 89.211 73.541A11.7706 11.7706 0 0 0 85.450 76.630A23.5888 23.5888 0 0 1 92.894 48.545A17.8760 17.8760 0 0 0 89.025 60.614A19.7267 19.7267 0 0 0 83.121 76.427A16.4285 16.4285 0 0 1 87.852 67.321A53.6968 53.6968 0 0 1 69.621 30.374A586.1107 586.1107 0 0 0 36.441 72.182A197.1498 197.1498 0 0 0 46.379 12.395A23.8143 23.8143 0 0 1 40.169 8.548A14.6591 14.6591 0 0 0 43.991 8.293A17.8321 17.8321 0 0 1 38.573 11.763A99.9859 99.9859 0 0 1 28.009 68.897A52.2748 52.2748 0 0 0 10.937 26.819A11.6217 11.6217 0 0 0 10.427 22.435A7.4624 7.4624 0 0 1 9.007 23.271A6.3806 6.3806 0 0 0 9.809 22.228A7.1894 7.1894 0 0 1 9.408 23.863A14.4194 14.4194 0 0 0 14.293 23.334A163.7460 163.7460 0 0 0 93.423 49.066A12.9792 12.9792 0 0 0 94.625 53.224A18.5360 18.5360 0 0 1 88.455 41.037A19.0449 19.0449 0 0 1 86.158 32.693A18.9194 18.9194 0 0 0 88.275 40.402A18.8084 18.8084 0 0 0 94.273 53.498A14.1776 14.1776 0 0 1 92.468 48.093A55.6506 55.6506 0 0 1 57.626 24.185A42.4471 42.4471 0 0 1 38.051 12.604A23.5990 23.5990 0 0 0 47.460 13.971A53.6872 53.6872 0 0 1 5.068 47.003A11.7882 11.7882 0 0 1 3.930 48.855A10.8308 10.8308 0 0 0 4.634 47.306A425.7076 425.7076 0 0 0 88.740 41.897A58.2831 58.2831 0 0 0 59.632 91.955A16.5436 16.5436 0 0 0 57.523 94.973A11.3223 11.3223 0 0 1 58.616 95.353A9.7809 9.7809 0 0 0 57.679 95.352A11.4261 11.4261 0 0 1 58.831 94.461A39.5854 39.5854 0 0 0 50.189 83.029" stroke="#2145e8" stroke-width="2.14"/>
+            </g>
+          </svg>Tuomas Sahlsten
+        </a>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#papers">Papers</a>
+          <a href="#leadership">Leadership</a>
+          <a href="#career"><span class="long-nav">Academic record</span><span class="short-nav">Career</span></a>
+          <a href="#teaching">Teaching</a>
+          <a href="#outreach">Outreach</a>
+        </nav>
+        <a class="button contact-link" href="#contact">Email <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section class="hero" id="about" aria-labelledby="name">
+        <div class="intro">
+          <p class="eyebrow"><span class="dash"></span>Mathematician <span class="slash">/</span> Helsinki, Finland</p>
+          <h1 id="name">Tuomas<br>Sahlsten</h1>
+          <p class="lead">I study <a href="#research">quantum dynamics</a> using fractal geometry, probability, harmonic analysis and dynamical systems. How do electron waves spread through crystals? What traces of classical chaos appear in the spectrum of hydrogen in a strong magnetic field?</p>
+          <div class="profile">
+            <img src="images/circlesmallbw.png" width="48" height="48" alt="Tuomas Sahlsten">
+            <p>Associate Professor, <a href="https://www.helsinki.fi/en/faculty-science/faculty/mathematics-and-statistics">University of Helsinki</a><br>Academy Research Fellow<span class="career-shortcut"> · <a href="#career">Academic record <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a></span></p>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="#research">Explore research <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="button" href="documents/SahlstenCurriculumVitae.pdf" id="cv">View CV <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+          </div>
+        </div>
+
+        <figure class="exhibit" id="hyperbolic-surface" aria-label="Eigenfunctions on a hyperbolic surface of genus 65">
+          <div class="art">
+            <i class="cross tl"></i><i class="cross tr"></i><i class="cross bl"></i><i class="cross br"></i>
+            <canvas tabindex="0" role="img" width="1280" height="1075"
+                    aria-label="A free quantum particle on a hyperbolic surface of genus 65. Height and shades of blue show the signed amplitude of a standing wave."
+                    aria-describedby="wave-description figure-help" title="Drag or use arrow keys to rotate. Home resets the view."></canvas>
+            <img class="still" src="images/eigenfunction-3.webp" alt="A free quantum particle on a hyperbolic surface of genus 65. Height and shades of blue show the signed amplitude of a standing wave." width="1280" height="1075">
+            <svg class="tile-lines" viewBox="-1 -1 2 2" aria-hidden="true" hidden><path class="tile-underlay"/><path class="tile-seams"/><path class="tile-boundary"/></svg>
+            <span class="sr-only" id="figure-help">Drag or use the arrow keys to rotate. Press Home to reset the view.</span>
+          </div>
+          <figcaption>
+            <div class="wave-tools" hidden>
+              <div class="genus-picker" role="group" aria-label="Surface genus">
+                <span>Genus</span>
+                <button type="button" data-genus="2" aria-pressed="false" title="Genus 2 · one octagon">2</button>
+                <button type="button" data-genus="5" aria-pressed="false" title="Genus 5 · 4 octagons">5</button>
+                <button type="button" data-genus="17" aria-pressed="false" title="Genus 17 · 16 octagons">17</button>
+                <button type="button" data-genus="65" aria-pressed="true" title="Genus 65 · 64 octagons">65</button>
+              </div>
+              <div class="eigen-picker" role="group" aria-label="Approximate Laplace eigenvalue">
+                <span>Eigenvalue <i>λ</i></span>
+                <button type="button" data-window="0" aria-pressed="false">8.34</button>
+                <button type="button" data-window="1" aria-pressed="false">21.13</button>
+                <button type="button" data-window="2" aria-pressed="true">36.46</button>
+                <button type="button" data-window="3" aria-pressed="false">78.96</button>
+              </div>
+              <div class="controls">
+                <button type="button" class="domain-toggle" aria-pressed="false" title="View the fundamental domain from above">Top view</button>
+                <button type="button" data-play aria-label="Pause animation" title="Pause animation">
+                  <svg class="icon pause" aria-hidden="true"><use href="#pause"/></svg>
+                  <svg class="icon play" aria-hidden="true"><use href="#play"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="caption"><span class="figure-title">Hyperbolic eigenfunction</span></div>
+            <p id="wave-description">This standing wave describes a free quantum particle on a negatively curved surface, where classical motion is chaotic.</p>
+            <p class="domain-caption" id="domain-description" hidden></p>
+            <a class="info" href="#eigenfunctions" aria-label="Details and papers on hyperbolic eigenfunctions"><svg class="icon" aria-hidden="true"><use href="#more-info"/></svg>Details &amp; papers</a>
+            <span class="sr-only" id="wave-status" role="status" aria-atomic="true"></span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="research" class="block" aria-labelledby="research-title">
+        <div class="section-title" id="research-links">
+          <h2 id="research-title">Research</h2>
+        </div>
+        <article class="feature" id="crystal">
+          <div class="finding">
+            <p class="eyebrow">Quantum dispersion &nbsp;/&nbsp; 2026</p>
+            <h3>How fast can a quantum wave disperse in a crystal?</h3>
+            <p>In models of periodic materials such as <a class="author" href="https://arxiv.org/abs/0709.1163" title="The electronic properties of graphene">graphene</a>, electrons hop between lattice sites. On a one-dimensional chain, some patterns of long-range hopping prevent dispersion. The wave travels while its peak stays high.</p>
+            <p><a class="author" href="https://sites.google.com/view/gaetan-leclerc-maths/home">Gaétan Leclerc</a>, <a class="author" href="https://sites.google.com/site/mostafasabrimath/">Mostafa Sabri</a> and I found that gaps between allowed hop lengths can amplify dispersion. The hop lengths grow as 1, λ, λ², … while the strength halves at each step. The ratio λ measures <strong>lacunarity</strong>. For any positive integer <i>n</i>, a sufficiently large λ makes the peak decay at least as fast as 1/<i>t</i><sup>n</sup> in the infinite crystal.</p>
+            <p>This leads to a <i>C</i><sup>α</sup> van der Corput lemma for Weierstrass functions. Rapid Fourier decay comes from rough oscillations that repeat across scales. Kahane found Fourier decay for images of measures under <a class="author" href="https://gallica.bnf.fr/ark:/12148/bpt6k6248450j/f35.item" title="Jean-Pierre Kahane, Images browniennes des ensembles parfaits (1966)">Brownian motion</a>. For fractional Brownian motion, rougher paths can give faster decay.</p>
+            <a class="info" href="#roughness" aria-label="Why roughness matters for Fourier decay and related papers"><svg class="icon" aria-hidden="true"><use href="#more-info"/></svg>Why roughness matters</a>
+          </div>
+          <figure id="wave-plot" class="propagation" aria-labelledby="plot-label">
+            <div class="plot-heading">
+              <h4 id="plot-label">Wave amplitude</h4>
+              <span class="distances">Hops <b>1, 2, 4, 8, …</b></span>
+            </div>
+            <div class="plot-area">
+              <img class="still-plot" alt="A tall central spike spreads into many smaller peaks over ten time units." src="images/dispersion.svg" width="550" height="207">
+              <svg class="traces" role="img" aria-label="Wave amplitude on a one-dimensional crystal" viewBox="0 0 550 207" stroke-linecap="round" stroke-linejoin="round"></svg>
+            </div>
+            <div class="playback" hidden>
+              <button type="button" class="paused" aria-label="Play wave propagation">
+                <svg class="icon play" aria-hidden="true"><use href="#play"/></svg>
+                <svg class="icon pause" aria-hidden="true"><use href="#pause"/></svg>
+              </button>
+              <input id="time" type="range" aria-label="Time in model units" min="0" max="10" step="0.05" value="10">
+              <output for="time" aria-live="off">t = 10.00</output>
+            </div>
+            <div class="model-picker" hidden>
+              <div class="compare-heading">
+                <span>Choose a crystal</span>
+                <span>Peak across all sites</span>
+              </div>
+              <div class="models" role="group" aria-label="Compare crystals at the selected time">
+                <button type="button" data-crystal="odd" aria-pressed="false">Odd hops</button>
+                <button type="button" data-crystal="2" aria-pressed="true">λ = 2</button>
+                <button type="button" data-crystal="3" aria-pressed="false">λ = 3</button>
+                <button type="button" data-crystal="4" aria-pressed="false">λ = 4</button>
+                <button type="button" data-crystal="6" aria-pressed="false">λ = 6</button>
+              </div>
+            </div>
+            <figcaption>
+              <span class="selected-model">The dark line shows the wave at <i>t</i> = 10 for λ = 2.</span>
+              The plot shows sites −48 to 48.
+              <a class="info" href="#model" aria-label="Crystal model and papers on quantum dispersion"><svg class="icon" aria-hidden="true"><use href="#more-info"/></svg>Model &amp; papers</a>
+            </figcaption>
+          </figure>
+        </article>
+        <div class="topics">
+          <article id="quantum-chaos">
+            <h3 id="methods">Quantum dynamics</h3>
+            <p>How do quantum waves spread, and where do they concentrate? We study how electrons <a href="https://arxiv.org/abs/2608.27326" title="Arbitrarily Fast Quantum Dispersion in Long-Range Crystals">travel through crystals</a>, how <a href="https://arxiv.org/abs/1605.05720" title="Quantum ergodicity and Benjamini–Schramm convergence of hyperbolic surfaces">classical chaos</a> shapes standing waves and how interactions affect <a href="https://arxiv.org/abs/2604.21582" title="Quantum Mixing for Schrödinger eigenfunctions in Benjamini-Schramm limit">quantum mixing</a> in a dilute Bose gas.</p>
+            <figure>
+              <img src="images/stadium.webp" width="300" height="136" alt="Amplitude of a numerical eigenfunction inside a stadium with semicircular ends. Darker blue marks larger absolute values.">
+              <figcaption>A standing wave in a stadium billiard</figcaption>
+            </figure>
+          </article>
+          <article id="fourier-decay">
+            <h3 id="fourier-example">Fourier decay</h3>
+            <p>The middle-thirds Cantor measure has Fourier peaks of equal height at powers of 3. For some other <a href="https://arxiv.org/abs/2311.00585" title="Fourier transforms and iterated function systems">stationary measures</a>, high-frequency oscillations cancel increasingly well and the Fourier transform decays. How do <a href="https://arxiv.org/abs/1902.00426" title="Trigonometric series and self-similar sets">arithmetic structure</a> and <a href="https://arxiv.org/abs/2009.01703" title="Fourier transform and expanding maps on Cantor sets">pseudorandomness</a> shape this cancellation?</p>
+            <figure>
+              <img src="images/cantor.svg" width="300" height="136" alt="Two Cantor constructions. At successive powers of three the Fourier magnitude stays at 0.371 for two copies scaled by one third. For a third and a quarter it falls from 0.470 to 0.003, with some fluctuations.">
+              <figcaption>Fourier amplitudes for two Cantor measures</figcaption>
+            </figure>
+          </article>
+          <article id="paper-fractals">
+            <h3 id="projection-example">Fractal geometry</h3>
+            <p>How much of a fractal’s <a href="https://arxiv.org/abs/1307.5023" title="Scaling scenery of (×m, ×n) invariant measures">fine structure</a> survives a projection to lower dimensions? For self-similar measures in three dimensions, dense rotations and a suitable energy bound give a density in <a href="https://arxiv.org/abs/2609.29301" title="Absolute continuity of projections and dimension conservation for self-similar sets and measures">every planar projection</a>.</p>
+            <figure>
+              <img src="images/projection.webp" width="300" height="136" alt="A self-similar set in three dimensions and its orthogonal projection onto a plane. Dashed lines show the direction of projection.">
+              <figcaption>A 3D fractal projected onto a plane</figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <section id="papers" class="block">
+        <div class="section-title" id="publications"><h2>Selected papers</h2>
+          <div class="resources">
+            <a class="text-link" href="documents/sahlsten_publ.pdf">Full list (PDF) <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a class="text-link" href="https://arxiv.org/a/0000-0001-5625-5481.html">arXiv <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            <a class="text-link" href="https://orcid.org/0000-0001-5625-5481">ORCID <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+          </div>
+        </div>
+        <div class="paper-grid">
+          <div class="paper-set" id="quantum-papers">
+            <h3>Quantum dynamics &amp; chaos</h3>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/2608.27326">Arbitrarily Fast Quantum Dispersion in Long-Range <span class="no-break">Crystals <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>For each positive integer <i>n</i>, we construct a one-dimensional crystal where the peak amplitude decays at least as fast as 1/<i>t</i><sup><i>n</i></sup>. The key is to leave large gaps between allowed hop lengths.</p>
+              <p class="byline">With <a href="https://sites.google.com/view/gaetan-leclerc-maths/home">Gaétan Leclerc</a> and <a href="https://sites.google.com/site/mostafasabrimath/">Mostafa Sabri</a> · Preprint · 2026</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/2604.21582">Quantum Mixing for Schrödinger eigenfunctions in Benjamini-Schramm <span class="no-break">limit <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>On suitable families of growing hyperbolic surfaces, quantum mixing persists in the presence of certain potentials. One application is the Hartree model of a dilute Bose gas.</p>
+              <p class="byline">With Kai Hippi, Félix Lequen, Søren Mikkelsen and Henrik Ueberschär · Preprint · 2026</p>
+            </article>
+            <article class="entry" id="paper-loops">
+              <h4><a href="https://arxiv.org/abs/1912.09961">Short geodesic loops and L<sup>p</sup> norms of eigenfunctions on large genus random <span class="no-break">surfaces <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>We count short geodesic loops to bound how strongly eigenfunctions can concentrate on random hyperbolic surfaces as the genus grows.</p>
+              <p class="byline">With Clifford Gilmore, Etienne Le Masson and Joe Thomas · Geometric and Functional Analysis · 2021</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/1605.05720">Quantum ergodicity and Benjamini–Schramm convergence of hyperbolic <span class="no-break">surfaces <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>For suitable families of hyperbolic surfaces, we establish quantum ergodicity as the <a class="surface-link" href="#hyperbolic-surface" title="Compare eigenfunctions at different genera">genus grows</a>. In a fixed energy window, most eigenfunctions distribute their probability mass in proportion to area.</p>
+              <p class="byline">With Etienne Le Masson · Duke Mathematical Journal · 2017</p>
+            </article>
+            <div class="further-reading">
+              <h4>Related papers</h4>
+              <a href="https://arxiv.org/abs/2006.14935">Quantum ergodicity for Eisenstein series on hyperbolic surfaces of large genus <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            </div>
+          </div>
+          <div class="paper-set" id="fourier-papers">
+            <h3>Fourier analysis &amp; dynamics</h3>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/2407.16699">Fourier decay from <span class="no-break">L<sup>2</sup>-flattening <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>L²-flattening from additive combinatorics gives a unified way to estimate Fourier decay for fractal measures. Applications range from equidistribution to essential spectral gaps on hyperbolic manifolds.</p>
+              <p class="byline">With Simon Baker and Osama Khalil · Annales scientifiques de l’École normale supérieure · To appear</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/2009.01703">Fourier transform and expanding maps on Cantor <span class="no-break">sets <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>For a class of expanding maps on Cantor sets, total nonlinearity forces polynomial Fourier decay for non-atomic Gibbs measures.</p>
+              <p class="byline">With Connor Stevens · American Journal of Mathematics&nbsp;·&nbsp;2024</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/1902.00426">Trigonometric series and self-similar <span class="no-break">sets <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>For a nontrivial self-similar set on the line, two contraction ratios with no common power ensure Fourier decay for all associated self-similar measures, even when the pieces overlap.</p>
+              <p class="byline">With Jialun Li · Journal of the European Mathematical Society · 2022</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/1312.3619">Fourier transforms of Gibbs measures for the Gauss <span class="no-break">map <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>We connect Diophantine approximation and thermodynamic formalism through continued fractions. This gives polynomial Fourier decay for the measure defined by Minkowski’s question mark function.</p>
+              <p class="byline">With Thomas Jordan · Mathematische Annalen · 2016</p>
+            </article>
+            <div class="further-reading">
+              <h4>Related papers</h4>
+              <a href="https://arxiv.org/abs/1903.09601">Fourier transform of self-affine measures <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+              <a href="https://arxiv.org/abs/2306.01389">Spectral gaps and Fourier dimension for self-conformal sets with overlaps <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            </div>
+          </div>
+          <div class="paper-set" id="fractal-papers">
+            <h3>Fractals &amp; probability</h3>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/2611.12607">Diophantine conditions for absolute continuity of projections for self-similar <span class="no-break">measures <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>We introduce an Itô calculus approach to sums and intersections of self-similar sets <i>K</i> and <i>L</i> on the line. Under Diophantine and dimension conditions, <span class="no-break"><i>uK</i> + <i>L</i></span> has positive length for every <span class="no-break"><i>u</i> ≠ 0</span>. For almost every <i>y</i> in this sum, <span class="no-break"><i>L</i> ∩ (<i>y</i> − <i>uK</i>)</span> has dimension <span class="no-break">dim <i>K</i> + dim <i>L</i> − 1</span>.</p>
+              <p class="byline">With Xiong Jin · Preprint · 2026</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/2609.29301">Absolute continuity of projections and dimension conservation for self-similar sets and <span class="no-break">measures <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>For self-similar measures in three or more dimensions, dense rotations and finite <i>s</i>-energy imply that every orthogonal projection onto a subspace of dimension below <i>s</i> is absolutely continuous.</p>
+              <p class="byline">With Xiong Jin · Preprint · 2026</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/1506.03773">On the Fourier analytic structure of the Brownian <span class="no-break">graph <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>We use Itô calculus to show that the graph of Brownian motion almost surely has Fourier dimension one, the maximum for a graph over an interval.</p>
+              <p class="byline">With Jonathan M. Fraser · Analysis &amp; PDE · 2018</p>
+            </article>
+            <article class="entry">
+              <h4><a href="https://arxiv.org/abs/1401.0231">Dynamics of the scenery flow and geometry of <span class="no-break">measures <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></h4>
+              <p>Using scenery flows and ideas from Furstenberg’s conditional probability chains (CP-chains), we show that sets and measures have the same maximal dimension at a given porosity.</p>
+              <p class="byline">With Antti Käenmäki and Pablo Shmerkin · Proceedings of the London Mathematical Society&nbsp;·&nbsp;2015</p>
+            </article>
+            <div class="further-reading">
+              <h4>Related papers</h4>
+              <a href="https://arxiv.org/abs/1101.2587">Radial projections of rectifiable sets <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+              <a href="https://arxiv.org/abs/1307.5023">Scaling scenery of (×<i>m</i>, ×<i>n</i>) invariant measures <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="leadership" class="block" aria-labelledby="leadership-title">
+        <div class="section-title">
+          <h2 id="leadership-title">Research leadership</h2>
+          <div class="resources"><a class="text-link" href="#group">People <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="#events">Events <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </div>
+        <div class="leadership-grid">
+          <article id="supervision">
+            <h3>Leading research groups</h3>
+            <p>I’ve led groups at the University of Manchester (2017–2021), Aalto University (2021–2023) and the University of Helsinki (since 2023). I’ve supervised <strong>five postdoctoral researchers</strong> and been the main supervisor for <strong>six PhD students</strong>.</p>
+            <p>In Helsinki, I lead a five-year project on quantum chaos in large systems of interacting particles, funded by the Research Council of Finland.</p>
+          </article>
+          <article>
+            <h3>Organising events</h3>
+            <p>In autumn 2026, I co-organised a <a href="#iml-semester">research semester at Institut Mittag-Leffler</a>. We brought together <strong>more than 100 researchers</strong> for weekly seminars and two week-long workshops.</p>
+            <p>The programme gave early-career researchers a chance to work across fractal geometry, harmonic analysis and dynamics on questions ranging from projections to quantum chaos.</p>
+          </article>
+        </div>
+        <div class="subsection" id="group">
+          <h3>Students &amp; postdocs</h3>
+          <p class="group-line">My group works across Fourier analysis, dynamical systems and mathematical physics.</p>
+          <div class="detail-body team">
+            <div>
+              <h4>Doctoral researchers</h4>
+              <ul class="clean">
+                <li><b>Alexandre Minetto</b>Helsinki, from 2026, with <a href="https://sites.google.com/view/gaetan-leclerc-maths/home">Gaétan Leclerc</a></li>
+                <li><b><a href="https://researchportal.helsinki.fi/en/persons/sampo-tapani-paukkonen">Sampo Paukkonen</a></b>Helsinki, from 2023</li>
+                <li><b><a href="https://math.aalto.fi/en/people/kai.hippi">Kai Hippi</a></b>Aalto, from 2022, with <a href="https://sites.google.com/site/henrikueberschaer/home">Henrik Ueberschär</a> <span class="no-break">and <a href="https://sites.google.com/view/sorenmikkelsen/home">Søren Mikkelsen</a></span></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Postdoctoral researchers</h4>
+              <ul class="clean">
+                <li><b><a href="https://sites.google.com/view/sorenmikkelsen/home">Søren Mikkelsen</a> &amp; <a href="https://sites.google.com/view/gaetan-leclerc-maths/home">Gaétan Leclerc</a></b>Helsinki, 2024–2026</li>
+                <li><b><a href="https://arxiv.org/search/math?searchtype=author&amp;query=Lequen,+F">Félix Lequen</a></b>Aalto, 2023–2024</li>
+                <li><b><a href="https://clhpeterson1870.github.io">Carsten Peterson</a></b>Aalto, summer 2023</li>
+                <li><b><a href="https://cliffgilmore.com">Clifford Gilmore</a></b>Manchester, 2018</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Manchester PhD alumni</h4>
+              <ul class="clean">
+                <li><b><a href="https://sites.google.com/view/joe-thomas/home">Joe Thomas</a></b>2021, with Etienne Le Masson</li>
+                <li><b><a href="https://sites.google.com/view/connor-stevens/">Connor Stevens</a></b>2021</li>
+                <li><b><a href="https://sites.google.com/view/boryskuca/home">Borys Kuca</a></b>2021, with Sean Prendiville and Donald Robertson</li>
+                <li><b><a href="https://research.manchester.ac.uk/en/studentTheses/open-maps-the-boundary-of-chaos-for-piecewise-monotonic-functions">Clément Hege</a></b>2023, co-supervised in 2018–2020</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="subsection" id="events">
+          <h3>Organised programmes &amp; events</h3>
+          <dl class="timeline events">
+            <dt id="quantum-fields">23–27 Aug 2027</dt>
+            <dd>
+              <b><a href="https://www.helsinki.fi/en/conferences/quantum-fields-geometry-probability-and-spectra">Quantum Fields: Geometry, Probability and Spectra</a></b>
+              <span>University of Helsinki · With Antti Kupiainen, Tuomo Kuusi, Petri Laarne and Christian Webb</span>
+            </dd>
+            <dt id="nordic-congress">20–23 Jun 2027</dt>
+            <dd>
+              <b><a href="https://ncm30.github.io/sessions/arithmetic-spectral-theory-and-mathematical-physics/">Arithmetic Spectral Theory and Mathematical Physics</a></b>
+              <span>Session at the <a href="https://ncm30.github.io/">30th Nordic Congress of Mathematicians</a>, Akureyri, Iceland · With Anders Karlsson, Pavel Kurasov, Pär Kurlberg and Annemarie Luger</span>
+            </dd>
+            <dt>14–18 Jun 2027</dt><dd><b><a href="https://www.helsinki.fi/en/conferences/fractal-geometry-and-quantum-dynamics">Fractal Geometry and Quantum Dynamics</a></b><span>University of Helsinki · <a href="https://www.helsinki.fi/en/conferences/fractal-geometry-and-quantum-dynamics/organisers-and-contact">Scientific organising committee</a></span></dd>
+            <dt id="iml-semester">2 Sep – 11 Dec 2026</dt><dd><b><a href="https://www.mittag-leffler.se/activities/interactions-between-fractal-geometry-harmonic-analysis-and-dynamical-systems/">Interactions between fractal geometry, harmonic analysis, and dynamical systems</a></b><span>Institut Mittag-Leffler, Stockholm · With Michael Björklund, Tuomas Orponen, Pablo Shmerkin and Hong Wang</span></dd>
+            <dt>10–13 Sep 2024</dt><dd><b><a href="manchester2024/index.html">Dynamical Systems, Number Theory, and Quantum Chaos</a></b><span>University of Manchester · With Amir Algom, Simon Baker, Thomas Jordan, Roman Schubert and Yotam Smilansky</span></dd>
+            <dt>24–28 Jun 2024</dt><dd><b><a href="https://www.helsinki.fi/en/conferences/bridging-physics-and-mathematics-quantum-many-body-chaos">Bridging the physics and mathematics of Quantum Many-Body Chaos</a></b><span>University of Helsinki · With Thomas Elliott and Zlatko Papić</span></dd>
+            <dt>8 Sep 2020</dt><dd><b>Mini Workshop on Random Surfaces</b><span>Online · With Michael Magee</span></dd>
+            <dt>16–18 May 2018</dt><dd><b><a href="https://www.ma.imperial.ac.uk/~dcheragh/AAD/default.htm">Analysis Aspects of Dynamics</a></b><span>Imperial College London · With Davoud Cheraghi</span></dd>
+            <dt>17–18 Jul 2014</dt><dd><b><a href="https://people.maths.bris.ac.uk/~matmj/projections.html">Projection and Slicing Theorems in Fractal Geometry</a></b><span>University of Bristol · With Thomas Jordan</span></dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="block" id="career" aria-labelledby="career-heading">
+        <div class="section-title" id="academic">
+          <h2 id="career-heading">Academic record</h2>
+          <div class="resources">
+            <a class="text-link" href="#papers">Papers <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="#group">People <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="#events">Events <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="documents/SahlstenCurriculumVitae.pdf">Full CV (PDF) <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+          </div>
+        </div>
+        <div class="positions">
+          <div class="appointments">
+            <h3>Appointments</h3>
+            <dl class="timeline">
+              <dt>2023–present</dt><dd><b>Associate Professor</b>University of Helsinki</dd>
+              <dt>2022–2027</dt><dd><b>Academy Research Fellow</b>Research Council of Finland</dd>
+              <dt>2021–2023</dt><dd><b>Senior Lecturer</b>Aalto University</dd>
+              <dt>2017–2021</dt><dd><b>Lecturer in Pure Mathematics</b>University of Manchester</dd>
+              <dt>2015–2017</dt><dd><b>Marie Curie Research Fellow</b>University of Bristol</dd>
+            </dl>
+            <h3 id="awards">Awards &amp; grants</h3>
+            <dl class="timeline distinction" aria-labelledby="awards">
+              <dt id="vaisala-prize">2026</dt>
+              <dd>
+                <b><a href="https://acadsci.fi/en/grants-and-prizes-category/the-academy-of-sciences-honors-a-researcher-studying-the-harmful-effects-of-gambling-and-two-researchers-studying-phenomena-in-mathematics-and-physics/">Väisälä Prize in <span class="no-break">Mathematics <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></b>
+                <span>Finnish Academy of Science and Letters</span>
+              </dd>
+              <dt>2023–2025</dt>
+              <dd><b>Dean’s Award</b>Aalto University</dd>
+              <dt>2022–2027</dt>
+              <dd>
+                <b><a href="https://researchportal.helsinki.fi/en/projects/quantum-chaos-of-large-and-many-body-systems-3/">Quantum chaos of large and many-body <span class="no-break">systems <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></b>
+                Research Council of Finland · Principal investigator
+              </dd>
+              <dt>2015–2017</dt>
+              <dd>
+                <b><a href="https://cordis.europa.eu/project/id/655310">Large deviations and measure rigidity in <span class="no-break">dynamics <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span></a></b>
+                Marie Skłodowska-Curie Individual Fellowship
+              </dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Early research &amp; education</h3>
+            <dl class="timeline">
+              <dt>2014–2015</dt><dd><b>Research Fellow</b>Einstein Institute of Mathematics, Hebrew University of Jerusalem</dd>
+              <dt>2013</dt><dd><b>Research Associate</b>University of Bristol</dd>
+              <dt>2012</dt><dd><b>Project Researcher</b>University of Oulu</dd>
+              <dt>2009–2012</dt><dd><b>PhD in Mathematics</b>University of Helsinki, supervised by Pertti Mattila</dd>
+              <dt>2006–2009</dt><dd><b>MSc and BSc in Mathematics</b>University of Helsinki, supervised by Ilkka Holopainen and Pertti Mattila</dd>
+            </dl>
+            <h3 id="editorial-service">Editorial service</h3>
+            <dl class="timeline editorial" aria-labelledby="editorial-service">
+              <dt>2024–present</dt><dd><b>Associate Editor</b>Mathematica Scandinavica</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <div class="learning">
+        <section class="block" id="teaching" aria-labelledby="teaching-heading">
+          <div class="section-title">
+            <h2 id="teaching-heading">Teaching</h2>
+          </div>
+          <div class="lesson-columns">
+            <div>
+              <img src="images/show.jpg" width="949" height="394" loading="lazy" alt="Tuomas explaining a mathematical model at a blackboard">
+              <p>I teach mathematics at Helsinki and supervise projects from undergraduate to doctoral level. At Manchester I managed the MSc in Pure Mathematics as Programme Tutor. I’m a <a href="https://www.advance-he.ac.uk/fellowship/fellowship">Fellow of the Higher Education Academy</a>.</p>
+              <h3 id="projects">Student projects</h3>
+              <div class="detail-body">
+                <p>Interested in a BSc, MSc or PhD project? <a href="mailto:tuomas.sahlsten@helsinki.fi?subject=Student%20project">Email me</a> with your interests and a little about the mathematics you’ve studied.</p>
+                <a class="text-link" href="#group">Research groups and doctoral supervision <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+              </div>
+              <h3>Lecture notes &amp; recordings</h3>
+              <div class="detail-body">
+                <ul class="clean">
+                  <li><b>Analysis, Random Walks and Groups</b>
+                    <a href="documents/arg_notes.pdf">Lecture notes (PDF)</a> · <a href="https://www.youtube.com/playlist?list=PLFQRaGYIjleIyi0B3XRA8NMSb667OFHn_">Video lectures</a> · <a href="https://mycourses.aalto.fi/course/view.php?id=36229">Aalto course</a>
+                  </li>
+                  <li><b>Additive Combinatorics and Ergodic Methods on Fractals</b><a href="documents/AddErgFra.pdf">Lecture notes (PDF)</a></li>
+                </ul>
+              </div>
+            </div>
+            <section id="courses" class="detail-body">
+              <h3>Courses</h3>
+              <ul class="clean course-list">
+                <li><b>Introduction to Riemannian Geometry</b>Helsinki, spring 2027 · <a href="documents/RiemannianGeometry.pdf" title="Introduction to Differential and Riemannian Geometry by Ilkka Holopainen, Jinpeng Lu, Anthony Mäkelä and Tuomas Sahlsten">Lecture notes (PDF)</a></li>
+                <li><b>Riemannian Geometry</b>Helsinki, autumn <a href="https://studies.helsinki.fi/courses/course-unit/otm-7395f7de-5ef6-4e4d-9f4a-569a96258476/MAST31026">2025</a> and <a href="https://studies.helsinki.fi/courses/course-implementation/hy-opt-cur-2425-df7c4e11-f67f-43c7-9dee-19d807531c59/MAST31026">2024</a>, with <a href="https://www.mv.helsinki.fi/home/jinpeng/">Jinpeng Lu</a></li>
+                <li><b><a href="https://studies.helsinki.fi/courses/course-implementation/hy-opt-cur-2324-68e9a719-2aff-4312-927e-49bdf77aedc3">Calculus I.B</a></b>Helsinki, spring 2024</li>
+                <li><b>Analysis, Random Walks and Groups</b>Aalto, spring 2023 · Manchester, spring and autumn 2020 and spring 2019</li>
+                <li><b><a href="https://mycourses.aalto.fi/course/view.php?id=31278">Foundations of Discrete Mathematics</a></b>Aalto, spring 2022 · MS-A0402</li>
+                <li><b><a href="https://mycourses.aalto.fi/course/view.php?id=32600">Differential and Integral Calculus 2</a></b>Aalto, spring 2022 · MS-A0211</li>
+                <li><b><a href="https://mycourses.aalto.fi/course/view.php?id=31216">Matriisilaskenta (Matrix Calculus)</a></b>Aalto, autumn 2021 · MS-A0004</li>
+                <li><b>Mathematics 0C2</b>Manchester, spring terms 2017–2020</li>
+                <li><b>Metric Spaces</b>Manchester, autumn 2017</li>
+                <li><b>Additive Combinatorics and Ergodic Methods on Fractals</b>Bristol, spring 2016</li>
+              </ul>
+            </section>
+          </div>
+        </section>
+
+        <section class="block" id="outreach" aria-labelledby="outreach-heading">
+          <div class="section-title">
+            <h2 id="outreach-heading">Outreach</h2>
+            <a class="text-link" href="https://www.youtube.com/channel/UC1DWustDKcBtof--y6LFYEQ">YouTube channel <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+          </div>
+          <div class="lesson-columns videos">
+            <div>
+              <img src="images/collaboration.jpg" width="1951" height="997" loading="lazy" alt="Researchers gathered around a laptop during a discussion">
+              <p>In my videos, I share the parts of mathematical research that rarely make it into a paper, from finding a first question to dealing with a failed approach.</p>
+            </div>
+            <div>
+              <a class="video" href="https://www.youtube.com/watch?v=5ilg4It3jvo">Starting a research project <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+              <a class="video" href="https://www.youtube.com/watch?v=CT5XBkDutQE">Dealing with failures in research <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a>
+              <h3>Making a maths paper</h3>
+              <div class="detail-body">
+                <p>Follow four of us as we work on a question about waves on random surfaces. You can also <a href="#paper-loops">read the resulting paper</a>.</p>
+                <p class="episodes">
+                  <a href="https://www.youtube.com/watch?v=0NKlvpy8CCo">Episode 1</a>
+                  <a href="https://www.youtube.com/watch?v=SfggEitDPrc">Episode 2</a>
+                  <a href="https://www.youtube.com/watch?v=ki7t11kt2rM">Episode 3</a>
+                  <a href="https://www.youtube.com/watch?v=nwnfclAq_ZU">Episode 4</a>
+                </p>
+                <a href="https://www.youtube.com/playlist?list=PLFQRaGYIjleJDAKsuD9OSB5a--DoFqKco">Full playlist on YouTube</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <dialog class="note" id="eigenfunctions" aria-labelledby="eigenfunctions-title">
+      <div class="note-header">
+        <h2 id="eigenfunctions-title">Hyperbolic eigenfunction</h2>
+        <a class="close-note" aria-label="Close" href="#about"><svg class="icon" aria-hidden="true"><use href="#dismiss"/></svg></a>
+      </div>
+      <div class="note-content" role="region" aria-labelledby="eigenfunctions-title" tabindex="0">
+          <p class="mode-detail">Numerical eigenvalue λ ≈ 36.46</p>
+          <p class="surface-detail">This surface has 65 handles. Its fundamental domain consists of 64 copies of an irregular octagon.</p>
+          <p class="viewing">Height and colour show signed amplitude. Changing genus keeps the same spectral window.</p>
+          <p>A classical particle follows a geodesic on this surface. Two trajectories starting almost side by side can separate exponentially fast. This is a feature of <a href="https://numdam.org/articles/10.5802/aif.2340/" target="_blank" rel="noopener noreferrer">Anosov dynamics<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+          <p>A free quantum particle has standing waves satisfying −Δ<i>u</i> = λ<i>u</i>. The probability of finding the particle in a region is the integral of |<i>u</i>|² over it, for a normalised wave. A deep trough counts just as much as a peak of the same height.</p>
+          <p>Choose <strong>Top view</strong> to see the <a href="https://www-library.desy.de/preparch/desy/1993/desy93-057.kek.pdf#page=4" target="_blank" rel="noopener noreferrer">irregular octagon studied by Aurich and Steiner<span class="sr-only"> (opens in a new tab)</span></a> at genus two. The larger surfaces are connected random covers. White lines mark where the copies join. We use quadratic finite elements to compute the waves, select modes that vary between sheets and scale each image separately.</p>
+          <h3><a href="https://arxiv.org/abs/1605.05720" target="_blank" rel="noopener noreferrer" title="Quantum ergodicity and Benjamini–Schramm convergence of hyperbolic surfaces (opens in a new tab)">Where the particle is likely to <span class="no-break">be <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>Etienne Le Masson and I studied quantum ergodicity as the genus grows while the energy window stays fixed. For example, choose a region covering a quarter of each surface. As the surfaces grow in a suitable family, most eigenfunctions in the window assign roughly a quarter of their probability to that region.</p>
+          <h3><a href="https://arxiv.org/abs/2006.14935" target="_blank" rel="noopener noreferrer" title="Quantum ergodicity for Eisenstein series on hyperbolic surfaces of large genus (opens in a new tab)">Surfaces with <span class="no-break">cusps <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>A cusp extends infinitely far while enclosing finite area. In a second paper, Etienne and I estimated how far the distribution of waves departs from uniformity, taking both standing waves and scattering states into account.</p>
+      </div>
+    </dialog>
+
+    <dialog class="note" id="model" aria-labelledby="model-title">
+      <div class="note-header">
+        <h2 id="model-title">The crystal model</h2>
+        <a class="close-note" aria-label="Close" href="#wave-plot"><svg class="icon" aria-hidden="true"><use href="#dismiss"/></svg></a>
+      </div>
+      <div class="note-content" role="region" aria-labelledby="model-title" tabindex="0">
+          <p>The particle starts at site zero. The dark line gives the magnitude of the quantum amplitude at the selected time. Earlier times recede into the background. The plot shows 97 sites, while the small graphs track the largest amplitude <strong>across all sites</strong>.</p>
+          <h3><a href="https://arxiv.org/abs/2411.14965" target="_blank" rel="noopener noreferrer" title="The curious spectra and dynamics of non-locally finite crystals (opens in a new tab)">Travelling <span class="no-break">peaks <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>Joachim Kerner, Olaf Post, <a href="https://sites.google.com/site/mostafasabrimath/" target="_blank" rel="noopener noreferrer">Mostafa Sabri<span class="sr-only"> (opens in a new tab)</span></a> and Matthias Täufer studied a crystal in which a particle can hop any odd distance <i>k</i> with weight 1/<i>k</i>². Two peaks travel away from the origin and retain their height. A wave can travel a long way without dispersing.</p>
+          <h3><a href="https://arxiv.org/abs/2608.27326" target="_blank" rel="noopener noreferrer" title="Arbitrarily Fast Quantum Dispersion in Long-Range Crystals (opens in a new tab)">Lacunary <span class="no-break">hopping <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>With <a href="https://sites.google.com/view/gaetan-leclerc-maths/home" target="_blank" rel="noopener noreferrer">Gaétan Leclerc<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://sites.google.com/site/mostafasabrimath/" target="_blank" rel="noopener noreferrer">Mostafa Sabri<span class="sr-only"> (opens in a new tab)</span></a>, I studied hops of length λ<sup>j</sup> in either direction, with weight 2<sup>−j</sup>. Try switching from λ = 2 to λ = 6 at <i>t</i> = 10. The peak falls from 0.159 to 0.044. At earlier times the order can change.</p>
+          <p>The simulation keeps eight hop lengths. Our theorem concerns infinitely many. For each positive integer <i>N</i>, choosing λ sufficiently large gives a bound of the form <i>C</i>/<i>t</i><sup><i>N</i></sup> on the peak at large times.</p>
+      </div>
+    </dialog>
+
+    <dialog class="note" id="roughness" aria-labelledby="roughness-title">
+      <div class="note-header">
+        <h2 id="roughness-title">Why roughness matters</h2>
+        <a class="close-note" aria-label="Close" href="#crystal"><svg class="icon" aria-hidden="true"><use href="#dismiss"/></svg></a>
+      </div>
+      <div class="note-content" role="region" aria-labelledby="roughness-title" tabindex="0">
+          <p>Each allowed hop contributes an oscillation to the energy of a quantum wave. Moving to the next hop multiplies the frequency by λ and halves its amplitude. In the infinite crystal the energy is a Weierstrass function. Zoom in and the same oscillations reappear.</p>
+          <h3><a href="https://arxiv.org/abs/2608.27326" target="_blank" rel="noopener noreferrer" title="Arbitrarily Fast Quantum Dispersion in Long-Range Crystals (opens in a new tab)">A <i>C</i><sup>α</sup> van der Corput <span class="no-break">lemma <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>Classical van der Corput estimates use derivatives to measure how fast a phase changes. The phase that <a href="https://sites.google.com/view/gaetan-leclerc-maths/home" target="_blank" rel="noopener noreferrer">Gaétan Leclerc<span class="sr-only"> (opens in a new tab)</span></a>, <a href="https://sites.google.com/site/mostafasabrimath/" target="_blank" rel="noopener noreferrer">Mostafa Sabri<span class="sr-only"> (opens in a new tab)</span></a> and I study can be nowhere differentiable. Its repeated oscillations across scales drive the cancellation. The rougher the phase becomes as λ increases, the faster the decay we can guarantee.</p>
+          <p>There is a striking consequence. Sample the function at a uniformly random point. The <a href="https://arxiv.org/html/2608.27326v2#S1.SS3" target="_blank" rel="noopener noreferrer">distribution of the resulting heights<span class="sr-only"> (opens in a new tab)</span></a> can have as many continuous derivatives as we prescribe, provided we choose λ large enough.</p>
+          <h3><a href="https://gallica.bnf.fr/ark:/12148/bpt6k6248450j/f35.item" target="_blank" rel="noopener noreferrer" title="Jean-Pierre Kahane, Images browniennes des ensembles parfaits (1966) (opens in a new tab)">Brownian images of <span class="no-break">measures <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>Start with a Frostman measure on time. Each interval of length <i>r</i> carries at most <i>C</i> <i>r</i><sup><i>s</i></sup> mass. Move the mass at time <i>t</i> to the position of a Brownian path at that time. In 1966 Jean-Pierre Kahane showed how this changes the Fourier transform. His <a href="https://gallica.bnf.fr/ark:/12148/bpt6k6248450j/f36.item" target="_blank" rel="noopener noreferrer" title="Images browniennes des ensembles parfaits, p. A614 (opens in a new tab)">estimate for Frostman measures<span class="sr-only"> (opens in a new tab)</span></a> gives decay of order |ξ|<sup>−<i>s</i></sup> up to a logarithmic factor, almost surely. He later gave <a href="https://www.impan.pl/shop/publication/transaction/download/product/91848#page=9" target="_blank" rel="noopener noreferrer" title="Kahane, Sets of uniqueness and sets of multiplicity, p. 63, estimate (S2) (opens in a new tab)">a general form of the estimate<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+          <p>For <a href="https://arxiv.org/html/2608.27326v2#S1.SS3" target="_blank" rel="noopener noreferrer">fractional Brownian motion<span class="sr-only"> (opens in a new tab)</span></a>, a smaller Hurst exponent gives rougher paths and can yield much faster Fourier decay. This is the probabilistic parallel to the crystal.</p>
+          <h3><a href="https://arxiv.org/abs/1506.03773" target="_blank" rel="noopener noreferrer" title="On the Fourier analytic structure of the Brownian graph (opens in a new tab)">Keeping time as well as <span class="no-break">position <svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a></h3>
+          <p>The graph records each pair of time and position. With Jonathan Fraser and Tuomas Orponen, I showed that the <a href="https://arxiv.org/abs/1211.4803" target="_blank" rel="noopener noreferrer" title="On Fourier analytic properties of graphs (opens in a new tab)">Fourier dimension of a graph<span class="sr-only"> (opens in a new tab)</span></a> of a real function on an interval is at most one. Jonathan and I then used Itô calculus to show that the Brownian graph almost surely reaches this bound.</p>
+      </div>
+    </dialog>
+
+    <footer id="contact" aria-labelledby="email-heading">
+      <div class="container contact">
+        <h2 id="email-heading">Email</h2>
+        <div class="email">
+          <a id="email" href="mailto:tuomas.sahlsten@helsinki.fi">tuomas.sahlsten@helsinki.fi</a>
+          <button type="button" class="copy" title="Copy email address" aria-label="Copy email address" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+          <span class="copy-status" role="status"></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
