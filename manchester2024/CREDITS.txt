@@ -1,0 +1,17 @@
+Manchester workshop archive
+10–13 September 2024
+https://www.mv.helsinki.fi/home/sahlsten/manchester2024/
+
+The workshop pages retain their original Helios design by AJ at HTML5 UP.
+https://html5up.net/helios
+https://html5up.net/license
+Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+For local use, the programme link now follows the original redirect to
+program.html. The booklet, organiser’s homepage and Source Sans Pro fonts
+use local paths. The unavailable menu overlay has been omitted.
+
+Font and icon notices are included in assets/webfonts/. The original script
+credits remain in assets/js/. All photographs, logos and conference materials
+belong to their respective owners.
